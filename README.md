@@ -1,66 +1,36 @@
-<h1 align="center">👩‍💻 Karine Aguiar Pereira</h1>
+# Olá, eu sou Karine Aguiar 👋
 
-<p align="center">
-  <strong>Estudante de Engenharia de Software | Foco em Java e Spring Boot</strong><br>
-  <i>Em busca da minha primeira oportunidade como estagiária back-end 💜</i>
-</p>
+**Estudante de Engenharia de Software | Java e Spring Boot | Rio de Janeiro, RJ**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-SpringBoot-8A2BE2?style=flat-square&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-Intermediário-DA70D6?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML/CSS-Front--end básico-EE82EE?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-Controle%20de%20versão-BA55D3?style=flat-square&logo=git&logoColor=white" />
-</p>
+Busco estágio em tecnologia (desenvolvimento ou dados), presencial/híbrido no Rio de Janeiro ou remoto.
 
----
+## Sobre
 
-###  Sobre mim
+Sou estudante de Engenharia de Software na UniCesumar (EAD), com previsão de conclusão em dezembro de 2027. Tenho base em Java, SQL e JavaScript e atuei como desenvolvedora web freelancer na Transbrasat (junho a outubro de 2026). Atualmente, também estudo dados e Business Intelligence.
 
-Sou estudante de Engenharia de Software, formada em Análise e Desenvolvimento de Sistemas e com grande interesse no desenvolvimento back-end. Tenho me dedicado a aprender **Java com Spring Boot** e já desenvolvi pequenos projetos integrando front-end básico com banco de dados MySQL.
+## Projeto em destaque
 
-Atualmente estudo na **DevSuperior** para aprofundar meus conhecimentos em desenvolvimento back-end, enquanto complemento minha formação com cursos na **Alura** e **Udemy**.
+### 📚 [LibraryMSystem](https://github.com/KarineA213/LibraryMSystem)
 
- *Busco uma oportunidade de estágio para aplicar meus conhecimentos em projetos reais, crescer profissionalmente e contribuir com entusiasmo e dedicação.*
+Sistema de gerenciamento de biblioteca com API REST em Java 21 e Spring Boot 3, persistência com JPA/Hibernate e H2 Database e interface web em HTML.
 
----
+## Tecnologias
 
-### 🛠️ Tecnologias e Ferramentas
+- Java
+- Spring Boot
+- SQL / MySQL
+- JavaScript
+- HTML
+- CSS
+- Git / GitHub
+- Maven
 
-| Categoria               | Conhecimentos                      |
-|------------------------|------------------------------------|
-| **Back-end**           | Java, Spring Boot, POO             |
-| **Banco de Dados**     | MySQL                              |
-| **Front-end**          | HTML, CSS                          |
-| **Controle de Versão** | Git                                |
-| **Frameworks Adicionais** | Spring Boot,Angular (em andamento)|
-| **IDEs**               | IntelliJ, Eclipse, VSCode          |
-| **Metodologias**       | Kanban, Scrumban                   |
+## Estudos e interesses
 
----
+- Dados
+- Power BI
+- Python
 
-###  Formação Acadêmica
+## Contato
 
--  **Pós-Graduação em Tecnologia JAVA** – UTFPR (UNIVERSIDADE FEDERAL TECNOLÓGICA DO PARANÁ) *(em andamento, previsão dez de 2026)*  
--  **Engenharia de Software** – UNICESUMAR *(em andamento, previsão dez de 2026)*  
--  **Análise e Desenvolvimento de Sistemas** – UNICESUMAR *(concluído)*  
--  **Ensino Médio Técnico em Administração** – *(2018)*  
-
----
-
-###  Cursos Complementares
-
-- **Java Back-End** – Oracle Next Education (ONE) – Alura 
-- **Java com Spring Boot** – DevSuperior (em andamento)  
-- **HTML & CSS** – Alura e Udemy 
-- **MySQL** – Alura 
-- **Inglês Avançado** – CNA e Aulas Particulares
-
----
-
-###  Atualmente estudando
-
-```txt
-🔸 Java com Spring Boot
-🔸 Boas práticas com Git e GitHub
-🔸 Front-end moderno com Angular
-🔸 Autenticação com OAuth2
+- LinkedIn: https://www.linkedin.com/in/karine-aguiarp
